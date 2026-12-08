@@ -1,0 +1,9 @@
+// markdownlint config for this repo: run with `npx markdownlint-cli2 README.md`.
+// Keeps the profile README consistent; only one rule is relaxed.
+{
+  // Start from all default rules (headings, lists, spacing, table style...).
+  "default": true,
+  // MD013 = line length. Off because GitHub wraps prose and table rows can't be broken
+  // without hurting the rendered page; short lines would only help raw-text readers.
+  "MD013": false
+}
